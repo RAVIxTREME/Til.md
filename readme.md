@@ -1,2 +1,4 @@
 this is what today i lean from 18july2026
 
+Explored and Leared basics Bootstrap but i will use vanilla css
+
